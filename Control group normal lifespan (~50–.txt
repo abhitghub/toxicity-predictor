@@ -1,0 +1,20 @@
+Control group: normal lifespan (~50–60 days)
+
+Exposed groups:
+
+Reduced lifespan depending on nanoparticle type and concentration
+
+e.g., ZnO at 10 mM → ~30 days, while Al₂O₃ at 0.1 mM had little to no effect
+
+Since raw days weren’t consistently given in numeric form for ML use, I converted that qualitative impact into a normalized score (1–10 scale) to represent:
+
+Lifespan_Score	Interpretation
+10	No effect (lifespan ~normal)
+5–6	Mild reduction (~15–25% shorter lifespan)
+2–4	Moderate reduction (~30–50%)
+1	Severe reduction / highly toxic
+
+ZnO 0.1 mM	~50 days	6
+ZnO 10 mM	~30 days	2
+Al₂O₃ 0.1 mM	~55 days	7
+Al₂O₃ 10 mM	~35–40 days	3
